@@ -424,33 +424,43 @@ class _ManSoanState extends State<ManSoan> {
   }
 
   Future<void> _luu() async {
-    if (!_formKey.currentState!.validate()) return;
+    if (_dangLuu || !_formKey.currentState!.validate()) return;
 
     setState(() => _dangLuu = true);
 
     final bayGio = DateTime.now();
     final db = Csdl.instance;
 
-    if (_laSua) {
-      await db.capNhat(
-        widget.ghiChu!.copyWith(
-          tieuDe: _tieuDeCtl.text.trim(),
-          noiDung: _noiDungCtl.text.trim(),
-          capNhatLuc: bayGio,
-        ),
-      );
-    } else {
-      await db.them(
-        GhiChu(
-          tieuDe: _tieuDeCtl.text.trim(),
-          noiDung: _noiDungCtl.text.trim(),
-          capNhatLuc: bayGio,
+    try {
+      if (_laSua) {
+        await db.capNhat(
+          widget.ghiChu!.copyWith(
+            tieuDe: _tieuDeCtl.text.trim(),
+            noiDung: _noiDungCtl.text.trim(),
+            capNhatLuc: bayGio,
+          ),
+        );
+      } else {
+        await db.them(
+          GhiChu(
+            tieuDe: _tieuDeCtl.text.trim(),
+            noiDung: _noiDungCtl.text.trim(),
+            capNhatLuc: bayGio,
+          ),
+        );
+      }
+
+      if (!mounted) return;
+      Navigator.pop(context, true); // true = đã lưu, màn trước nạp lại
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _dangLuu = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Không thể lưu ghi chú. Vui lòng thử lại.'),
         ),
       );
     }
-
-    if (!mounted) return;
-    Navigator.pop(context, true); // true = đã lưu, màn trước nạp lại
   }
 
   @override

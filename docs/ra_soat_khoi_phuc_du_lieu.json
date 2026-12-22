@@ -1,0 +1,22 @@
+{
+  "originalPackage": "vn.edu.vhu.ltdd.f7_ghichu",
+  "restoredAfterFlutterTeardown": true,
+  "allFilesByteIdentical": true,
+  "checks": [
+    {
+      "file": "databases/ghi_chu.db",
+      "byteIdentical": true,
+      "bytes": 20480
+    },
+    {
+      "file": "databases/ghi_chu.db-journal",
+      "byteIdentical": true,
+      "bytes": 0
+    },
+    {
+      "file": "shared_prefs/FlutterSharedPreferences.xml",
+      "byteIdentical": true,
+      "bytes": 173
+    }
+  ]
+}

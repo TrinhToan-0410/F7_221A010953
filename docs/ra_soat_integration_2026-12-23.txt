@@ -1,0 +1,11 @@
+Resolving dependencies...
+Downloading packages...
+Got dependencies!
+00:00 +0: loading C:/dev/LTDD/.task-cache/review-isolated/f7_ghichu/integration_test/app_test.dart
+Running Gradle task 'assembleDebug'...                             83.2s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...        2,797ms
+00:00 +0: SQLite ghi chú: thêm sửa ghim tìm xóa hoàn tác và mở lại
+F7_TEST_TITLE=Kiem thu F7 1797970797743
+00:16 +1: (tearDownAll)
+00:18 +1: All tests passed!

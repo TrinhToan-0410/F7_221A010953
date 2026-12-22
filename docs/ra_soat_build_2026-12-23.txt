@@ -1,0 +1,8 @@
+Formatted lib\main.dart
+Formatted test\save_error_test.dart
+Formatted 5 files (2 changed) in 0.09 seconds.
+Analyzing f7_ghichu...                                          
+No issues found! (ran in 7.7s)
+00:00 +0: loading C:/dev/LTDD/f7_ghichu/test/save_error_test.dart
+00:00 +0: Lỗi SQLite giữ nội dung và cho phép lưu lại
+00:02 +1: All tests passed!
