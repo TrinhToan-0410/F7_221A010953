@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 2,
+  "rowCount": 1,
+  "dark": true,
+  "allNotesPreserved": true,
+  "v1NotePreserved": true,
+  "notesFromTests": [
+    {
+      "id": 1,
+      "tieu_de": "Kiem thu F7 nang cap",
+      "noi_dung": "Noi dung can giu sau nang cap va mo lai",
+      "cap_nhat_luc": 1797943005939,
+      "ghim": 0
+    }
+  ]
+}
