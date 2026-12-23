@@ -1,0 +1,14 @@
+[
+  {
+    "versionCode": 1,
+    "package": "vn.edu.vhu.ltdd.f7_ghichu.upgrade",
+    "sha256": "869812d929e942b8a813dd18a217c88dd54498ac89f1e8b8ec37628c761f1a75",
+    "certificateSha256": "86ea9c62c8d9d537960dfc3dd150f8494b4392b8abaccbe558e86591fb0bb2aa"
+  },
+  {
+    "versionCode": 2,
+    "package": "vn.edu.vhu.ltdd.f7_ghichu.upgrade",
+    "sha256": "1f67bd0286d83937f5dd27fa0f6495dcef8df60ba6763a42acb7ead8ae107373",
+    "certificateSha256": "86ea9c62c8d9d537960dfc3dd150f8494b4392b8abaccbe558e86591fb0bb2aa"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "package": "vn.edu.vhu.ltdd.f7_ghichu.upgrade",
+  "legacyProvenance": "Reconstructed schema-v1 APK with UI; not historical released APK",
+  "installReplace": true,
+  "versionCodeBefore": 1,
+  "versionCodeAfter": 2,
+  "allOldColumnsAndIdsPreserved": true,
+  "newPinDefaultZero": true,
+  "darkAndSortPreferencesPreserved": true,
+  "titleSortAfterFreshProcess": true,
+  "before": {
+    "version": 1,
+    "columns": [
+      "id",
+      "tieu_de",
+      "noi_dung",
+      "cap_nhat_luc"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "tieu_de": "Zulu cũ",
+        "noi_dung": "Nội dung tiếng Việt, \"giữ nguyên\"",
+        "cap_nhat_luc": 1798015944706
+      },
+      {
+        "id": 2,
+        "tieu_de": "Alpha mới",
+        "noi_dung": "Dòng thứ hai sau cài đè",
+        "cap_nhat_luc": 1798015977417
+      }
+    ]
+  },
+  "after": {
+    "version": 2,
+    "columns": [
+      "id",
+      "tieu_de",
+      "noi_dung",
+      "cap_nhat_luc",
+      "ghim"
+    ],
+    "rows": [
+      {
+        "id": 1,
+        "tieu_de": "Zulu cũ",
+        "noi_dung": "Nội dung tiếng Việt, \"giữ nguyên\"",
+        "cap_nhat_luc": 1798015944706,
+        "ghim": 0
+      },
+      {
+        "id": 2,
+        "tieu_de": "Alpha mới",
+        "noi_dung": "Dòng thứ hai sau cài đè",
+        "cap_nhat_luc": 1798015977417,
+        "ghim": 0
+      }
+    ]
+  }
+}
